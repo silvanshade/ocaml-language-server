@@ -63,7 +63,7 @@
   "dependencies": {
     "async": "2.6.0",
     "deepmerge": "2.1.0",
-    "glob": "7.1.2",
+    "glob": "14.0.6",
     "lodash": "4.17.5",
     "lokijs": "1.5.3",
     "pegjs": "0.10.0",
